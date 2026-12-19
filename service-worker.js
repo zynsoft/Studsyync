@@ -1,6 +1,6 @@
 // Study Sync — Service Worker
 // Bumping CACHE_NAME forces old caches to be dropped on the next visit.
-const CACHE_NAME = "study-sync-cache-v3";
+const CACHE_NAME = "study-sync-cache-v4";
 
 const APP_SHELL = [
   "./",
